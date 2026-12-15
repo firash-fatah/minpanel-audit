@@ -1,0 +1,8 @@
+minpanel-audit-*/
+*.pcap
+*.pcapng
+install.sh
+minpanel-linux-*
+minpanel.exe
+audit.out
+run.log
